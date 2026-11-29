@@ -686,6 +686,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Bézout's Lemma
 |  |
 | ------- |
@@ -726,4 +727,8 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
