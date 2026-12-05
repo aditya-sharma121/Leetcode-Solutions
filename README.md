@@ -696,6 +696,7 @@
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [1202-smallest-string-with-swaps](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -703,6 +704,7 @@
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [1202-smallest-string-with-swaps](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
@@ -754,6 +756,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Least Common Multiple
 |  |
@@ -763,4 +766,12 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
