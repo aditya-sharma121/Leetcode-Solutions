@@ -174,6 +174,7 @@
 | [0856-score-of-parentheses](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0856-score-of-parentheses) |
 | [0929-unique-email-addresses](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0929-unique-email-addresses) |
 | [1021-remove-outermost-parentheses](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1202-smallest-string-with-swaps](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -587,6 +588,7 @@
 | [0844-backspace-string-compare](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
