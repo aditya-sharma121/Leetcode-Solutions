@@ -793,4 +793,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
