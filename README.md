@@ -246,6 +246,7 @@
 | [0537-complex-number-multiplication](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0537-complex-number-multiplication) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0812-largest-triangle-area](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0877-stone-game) |
@@ -529,6 +530,7 @@
 | [0191-number-of-1-bits](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0191-number-of-1-bits) |
 | [0338-counting-bits](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3011-find-if-array-can-be-sorted](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/3011-find-if-array-can-be-sorted) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -717,6 +719,7 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
+| [0672-bulb-switcher-ii](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
@@ -725,6 +728,7 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
+| [0672-bulb-switcher-ii](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/aditya-sharma121/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
